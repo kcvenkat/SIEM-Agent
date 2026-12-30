@@ -1,0 +1,6 @@
+litellm
+PyAudio
+pyttsx3
+python-dotenv
+rich
+SpeechRecognition

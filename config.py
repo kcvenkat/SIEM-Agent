@@ -1,0 +1,3 @@
+DEFAULT_MODEL = "gemini/gemini-3.8-flash"
+MAX_AGENT_STEPS = 8
+TOOL_EXECUTION_TIMEOUT = 30

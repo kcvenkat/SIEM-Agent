@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L.U.C.Y</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="depth-grid" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="topbar">
+      <span class="brand">L.U.C.Y <span class="version">V2</span></span>
+    </header>
+
+    <section class="core-area" aria-label="L.U.C.Y AI status">
+      <div class="edge-line edge-one"></div>
+      <div class="edge-line edge-two"></div>
+      <div class="edge-line edge-three"></div>
+      <div id="core" class="core" aria-live="polite">
+        <span class="core-glow"></span>
+      </div>
+    </section>
+
+    <section class="subtitles" aria-live="polite">
+      <p id="subtitle">Ready.</p>
+    </section>
+
+    <section id="confirmation" class="confirmation" aria-live="assertive" hidden>
+      <p id="confirmation-prompt"></p>
+      <div class="confirmation-actions">
+        <button id="confirm-yes" type="button">Allow</button>
+        <button id="confirm-no" type="button">Deny</button>
+      </div>
+    </section>
+
+    <form id="chat-form" class="composer">
+      <button id="mic-button" class="icon-button" type="button" aria-label="Speak">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 1 0-8 0v5a4 4 0 0 0 4 4Zm7-4a7 7 0 0 1-14 0m7 7v4m-4 0h8"/>
+        </svg>
+      </button>
+      <input id="message" type="text" autocomplete="off" placeholder="Message L.U.C.Y" aria-label="Message L.U.C.Y">
+      <button class="send-button" type="submit" aria-label="Send">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m5 12 14-7-7 14-2-6-5-1Z"/>
+        </svg>
+      </button>
+    </form>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
